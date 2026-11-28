@@ -22,6 +22,19 @@ var HSM = {
     { name: "Life & Arts",    file: "life-arts.html",      blurb: "Culture, food, festivals, craft and the lighter side of Zenchou." }
   ],
 
+  /* Ads shared across every page. Swap the HTML here to change an ad everywhere at once. */
+  ads: {
+    /* Sidebar, top: exclusive to Raiu Warp Services */
+    sidebarTop:
+      '<div class="ad ad-raiu">' +
+        '<span class="ad-label">Advertisement</span>' +
+        '<img class="raiu-logo" src="images/raiu-warp-logo.png" alt="Raiu Warp Services logo">' +
+        '<h5>Raiu Warp Services</h5>' +
+        '<p class="raiu-slogan">Getting you where you need to be, wherever you are.</p>' +
+        '<a class="raiu-phone" href="tel:09047691573">☎ 090-47691573</a>' +
+      '</div>'
+  },
+
   /* Comments on article pages. They're saved in a free Supabase database.
      Until these two are filled in, the comment box shows but can't post. */
   comments: {
@@ -105,12 +118,12 @@ var HSM = {
     side.innerHTML =
       '<div class="most-read"><div class="section-title" style="margin-top:0">Most Read</div>' +
         '<ol id="mostReadList"></ol><p class="empty" id="mostReadEmpty">Nothing here yet.</p></div>' +
-      '<div class="ad ad-open"><span class="ad-label">Ad Space Available</span>' +
-        '<div class="ad-suits" aria-hidden="true">♠ ♥ ♦ ♣</div><h5>Your Ad Here</h5>' +
-        '<p>Local businesses of Zenchou: reach the readers who follow the adepts.</p>' +
-        '<a class="btn" href="advertise.html">Reserve This Spot</a></div>' +
+      '<div id="adSidebarTop"></div>' +
       '<div class="newsletter" id="newsletter"></div>';
   }
+
+  /* ---------- Shared ads ---------- */
+  if ($("adSidebarTop")) $("adSidebarTop").innerHTML = HSM.ads.sidebarTop;
 
   /* ---------- Newsletter box ---------- */
   var nl = $("newsletter");
