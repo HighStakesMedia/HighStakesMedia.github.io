@@ -50,7 +50,7 @@
 window.ARTICLES = [
 
   {
-    title: "Good Day, Zenchou",
+    title: "Nightlife Lives On: La Magnifique’s Happy Hour Brings Cheer to the City of Omens",
     url: "la-magnifique-happy-hour.html",
     date: "2019-06-11",
     section: "Life & Arts",
