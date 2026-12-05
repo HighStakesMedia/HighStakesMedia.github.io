@@ -56,7 +56,9 @@ window.ARTICLES = [
     section: "Zenchou",
     also: ["Politics"],
     summary: "With Lady Sadame out of sight, Kiseki's Ringbearers asked students to step up and defend the school. Many answered. Nobody could say where the Headmistress has gone.",
-    author: "Kivriel"
+    author: "Kivriel",
+    image: "images/kiseki-academy.jpg",
+    caption: "Kiseki Academy, where the Ringbearers called on the student body to help defend the Association."
   },
 
   {
