@@ -125,14 +125,38 @@ var HSM = {
   /* ---------- Shared ads ---------- */
   if ($("adSidebarTop")) $("adSidebarTop").innerHTML = HSM.ads.sidebarTop;
 
-  /* ---------- Newsletter box ---------- */
+  /* ---------- Newsletter box (The Morning Dispatch) ----------
+     Sign-ups are saved to the "subscribers" table in the same Supabase project as comments.
+     Visitors can add a handle but can't read the list; see it in Supabase under Table Editor -> subscribers. */
   var nl = $("newsletter");
   if (nl) {
     nl.innerHTML = '<h5>The Morning Dispatch</h5><p>Zenchou\'s biggest stories, direct to you via the SuperNat.</p>' +
-      '<form><input type="text" placeholder="Your SuperNat handle" aria-label="Your SuperNat handle"><button type="submit">Subscribe</button></form>';
-    nl.querySelector("form").addEventListener("submit", function (e) {
+      '<form novalidate><div class="nl-handle"><span class="handle-prefix" aria-hidden="true">%</span>' +
+      '<input type="text" maxlength="200" placeholder="Your SuperNat handle" aria-label="Your SuperNat handle, after the %" spellcheck="false" autocomplete="nickname"></div>' +
+      '<button type="submit">Subscribe</button></form><p class="nl-msg" aria-live="polite"></p>';
+    var nlForm = nl.querySelector("form"), nlInput = nl.querySelector("input"), nlBtn = nl.querySelector("button"), nlMsg = nl.querySelector(".nl-msg");
+    try { nlInput.value = (localStorage.getItem("hsm-handle") || "").replace(/^%/, ""); } catch (e) {}
+    nlInput.addEventListener("input", function () {
+      if (nlInput.value.charAt(0) === "%") nlInput.value = nlInput.value.replace(/^%+/, "");   /* the % is already there */
+      nlMsg.textContent = "";
+    });
+    nlForm.addEventListener("submit", function (e) {
       e.preventDefault();
-      this.outerHTML = '<p style="color:inherit;margin:0">You\'re subscribed. ✓</p>';
+      var name = nlInput.value.trim(), n = window.Intl && Intl.Segmenter ? Array.from(new Intl.Segmenter().segment(name)).length : Array.from(name).length;
+      if (n < 1 || n > 64) { nlMsg.textContent = "Enter your SuperNat handle (up to 64 characters)."; return; }
+      var cfg = HSM.comments || {};
+      if (!cfg.supabaseUrl || !cfg.supabaseKey) { nlMsg.textContent = "Sign-ups aren't connected yet."; return; }
+      var handle = "%" + name, headers = { "apikey": cfg.supabaseKey, "Content-Type": "application/json", "Prefer": "return=minimal" };
+      if (/^eyJ/.test(cfg.supabaseKey)) headers["Authorization"] = "Bearer " + cfg.supabaseKey;
+      nlBtn.disabled = true; nlMsg.textContent = "Signing you up…";
+      fetch(cfg.supabaseUrl.replace(/\/$/, "") + "/rest/v1/subscribers", { method: "POST", headers: headers, body: JSON.stringify({ handle: handle }) })
+        .then(function (r) {
+          if (!r.ok && r.status !== 409) throw r;    /* 409 = this handle is already on the list */
+          try { localStorage.setItem("hsm-handle", handle); } catch (e) {}
+          nlForm.outerHTML = '<p style="color:inherit;margin:0">' + (r.status === 409 ? 'You\'re already subscribed' : 'You\'re subscribed') + ', ' + esc(handle) + '. ✓</p>';
+          nlMsg.textContent = "";
+        })
+        .catch(function () { nlBtn.disabled = false; nlMsg.textContent = "Couldn't sign you up. Try again."; });
     });
   }
 
