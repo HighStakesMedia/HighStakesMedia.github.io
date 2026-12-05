@@ -266,3 +266,13 @@
 
 /* Article pictures share the story column's width, so lead and in-story images line up */
 article > .media, .article-body .media { max-width: 700px; }
+
+/* Morning Dispatch handle box: fixed % in front, like the comment box */
+.newsletter .nl-handle { flex: 1; min-width: 0; display: flex; align-items: stretch; border: 1px solid var(--rule); background: var(--deep); }
+.newsletter .nl-handle:focus-within { outline: 2px solid var(--accent); outline-offset: -1px; }
+.newsletter .nl-handle input { border: none; background: transparent; padding-left: 2px; }
+.newsletter .nl-handle input:focus { outline: none; }
+html[data-theme="light"] .newsletter .nl-handle { background: #fff; }
+.newsletter .nl-msg { margin: 8px 0 0; font: 13px var(--sans); color: var(--muted); }
+.newsletter .nl-msg:empty { display: none; }
+.newsletter button:disabled { opacity: .5; cursor: wait; }
