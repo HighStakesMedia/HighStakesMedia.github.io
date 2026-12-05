@@ -50,6 +50,16 @@
 window.ARTICLES = [
 
   {
+    title: "Good Day, Zenchou",
+    url: "la-magnifique-happy-hour.html",
+    date: "2019-06-11",
+    section: "Life & Arts",
+    also: ["Zenchou"],
+    summary: "In a city known for strife and misfortune, La Magnifique's \"Happy Hour\" makes the case that Zenchou's nightlife is alive and well.",
+    author: "Cenon"
+  },
+
+  {
     title: "Who Holds the Projector? A Closer Look at Project Torukia and the Clan Some Are Calling Zenchou's \"Otherworld Illuminati\"",
     url: "projectors-guild-torukia.html",
     date: "2019-05-11",

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  /* Apply saved theme before the page draws, so there is no flash. Dark is the default. */
+  try { if (localStorage.getItem("hsm-theme") === "light") document.documentElement.setAttribute("data-theme", "light"); } catch (e) {}
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27 fill=%27%23d4af37%27%3E%E2%99%A0%3C/text%3E%3C/svg%3E">
+<title>Good Day, Zenchou — High Stakes Media</title>
+<meta name="description" content="High Stakes Media: independent reporting on the Spiritual Adepts of Zenchou.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body data-page="article">
+<div id="site-header"></div>
+
+<main>
+  <div class="wrap grid">
+    <article>
+      <header class="article-head">
+        <span class="tag" id="articleSection"></span>
+        <h1 id="articleTitle"></h1>
+        <p class="dek" id="articleDek"></p>
+        <p class="byline" id="articleByline"></p>
+      </header>
+
+      <div class="article-body">
+        <p>Many of the recent happenings within the city would have one to believe that the infamous City of Omens is nothing but a war zone riddled with strife and misfortune. However, the cabaret club known as La Magnifique stands to contradict the city’s legacy with it’s recent “Happy Hour” event. Tantalizing, well-priced food and beverages are the venues initial hook, as their masterful chef mans the kitchen as a one man show. From there, once you are seated and with satiated hunger, you start to really get pulled in by the hidden qualities this wallflower of a place has to offer.</p>
+        <p>Beyond the edible menu, the cabaret sports a beautiful selection of waitresses who eagerly wait upon patrons at each of the tables. During the latest Happy Hour, the MVPs of such were non-other than the chipper, vulpine vixen Diana, the enchanting face of La Magnifique herself Ellen-Grace, and finally the green yet pristine new hire Kymora. Each of them attended to some hundreds of guest with the utmost efficiency. Service with not only a smile, but also looks that are assured to be easy on nearly anyone’s eyes.</p>
+        <p>Following this, the evening took a shift beyond mere spectating into a more involved approach with the introduction of Karaoke! Many guests took to the dance floor to give their best shot at imitating many of the classic hits we’ve come to know today. The crowd responded in kind with many a cheer and a laughter that was utterly infectious for all who were present. La Magnifique exuded a powerful energy that night that simply could not be done proper justice with just words.</p>
+        <p>Both the Citizens of Zenchou and the visitors alike should rest easy knowing that the nightlife is alive and well still within the city. Ellen-Grace and the Projector’s Guild both are working to the bone to provide an oasis-like experience amidst the dry wasteland that is Zenchou’s entertainment scene. Will they continue to monopolize on this blue ocean of untapped potential? Or will there perhaps be more syndicates who will throw their hat in the ring? Only time will tell!</p>
+        <div class="article-end" aria-hidden="true">♠ ♥ ♦ ♣</div>
+      </div>
+
+      <!-- Comments: readers must enter a SuperNat handle to post -->
+      <section id="comments"></section>
+
+      <div id="moreFrom" hidden>
+        <div class="section-title" id="moreTitle">More stories</div>
+        <div id="moreList"></div>
+      </div>
+    </article>
+    <aside id="site-sidebar"></aside>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+<script>/* Always load the newest article list (skips the browser's saved copy) */ document.write('<script src="articles.js?t=' + Date.now() + '"><\/script>');</script>
+<script src="site.js?v=2"></script>
+</body>
+</html>
