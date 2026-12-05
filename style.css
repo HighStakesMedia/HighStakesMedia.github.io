@@ -263,3 +263,6 @@
 .staff-card .photo { display: block; width: calc(100% + 36px); margin: -18px -18px 14px; aspect-ratio: 4/5; object-fit: cover; object-position: top; border-bottom: 2px solid var(--accent); background: #fff; }
 .staff-card .hobbies { font: 13px var(--sans); color: var(--muted); border-top: 1px solid var(--rule); padding-top: 8px; margin-top: 10px; }
 .staff-card .hobbies strong { color: var(--silver); }
+
+/* Article pictures share the story column's width, so lead and in-story images line up */
+article > .media, .article-body .media { max-width: 700px; }

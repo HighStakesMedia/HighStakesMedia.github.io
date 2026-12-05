@@ -50,6 +50,18 @@
 window.ARTICLES = [
 
   {
+    title: "Kiseki Turns to Its Students: Ringbearers Call for Volunteers to Defend the Association",
+    url: "kiseki-ringbearers-call-for-volunteers.html",
+    date: "2019-06-03",
+    section: "Zenchou",
+    also: ["Politics"],
+    summary: "With Lady Sadame out of sight, Kiseki's Ringbearers asked students to step up and defend the school. Many answered. Nobody could say where the Headmistress has gone.",
+    author: "Kivriel",
+    image: "images/kiseki-academy.jpg",
+    caption: "Kiseki Academy, where the Ringbearers called on the student body to help defend the Association."
+  },
+
+  {
     title: "Nightlife Lives On: La Magnifique’s Happy Hour Brings Cheer to the City of Omens",
     url: "la-magnifique-happy-hour.html",
     date: "2019-06-03",
