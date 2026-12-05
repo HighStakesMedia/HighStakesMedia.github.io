@@ -56,7 +56,9 @@ window.ARTICLES = [
     section: "Life & Arts",
     also: ["Zenchou"],
     summary: "In a city known for strife and misfortune, La Magnifique's \"Happy Hour\" makes the case that Zenchou's nightlife is alive and well.",
-    author: "Cenon"
+    author: "Cenon",
+    image: "images/la-magnifique-bar.jpg",
+    caption: "Drinks are poured at La Magnifique during the club’s latest Happy Hour."
   },
 
   {
