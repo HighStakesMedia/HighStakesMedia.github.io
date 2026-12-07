@@ -56,7 +56,10 @@ window.ARTICLES = [
     section: "Life & Arts",
     also: ["Zenchou"],
     summary: "Kiseki traded its postponed tournament for a night of glitz and glam: stunning entrances, a Devil on the dance floor... and, before it was over, a brawl at that very same bar.",
-    author: "Kivriel"
+    author: "Kivriel",
+    image: "images/gala-devil-dance-floor.jpg",
+    caption: "The Arithmetic Devil, Thales, takes the floor at the Kiseki Gala.",
+    lead: true
   },
 
   {
@@ -94,7 +97,7 @@ window.ARTICLES = [
     image: "images/projectors-stock-climb.jpg",
     caption: "Years of uninterrupted growth for the Projector's Guild... until this April.",
     breaking: true,
-    lead: true
+    topStory: true
   },
 
   {
