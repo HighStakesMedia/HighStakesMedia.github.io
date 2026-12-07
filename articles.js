@@ -50,6 +50,16 @@
 window.ARTICLES = [
 
   {
+    title: "Diamonds, Devils and a Dance Floor: Inside the Kiseki Gala",
+    url: "kiseki-gala-report.html",
+    date: "2019-06-11",
+    section: "Life & Arts",
+    also: ["Zenchou"],
+    summary: "Kiseki traded its postponed tournament for a gala. There were stunning entrances, a rabbit behind the bar, a Devil on the dance floor... and a night that did not end quietly.",
+    author: "Kivriel"
+  },
+
+  {
     title: "Kiseki Turns to Its Students: Ringbearers Call for Volunteers to Defend the Association",
     url: "kiseki-ringbearers-call-for-volunteers.html",
     date: "2019-06-03",
