@@ -57,8 +57,8 @@ window.ARTICLES = [
     also: ["Zenchou"],
     summary: "Kiseki traded its postponed tournament for a night of glitz and glam: stunning entrances, a Devil on the dance floor... and, before it was over, a brawl at that very same bar.",
     author: "Kivriel",
-    image: "images/gala-devil-dance-floor.jpg",
-    caption: "The Arithmetic Devil, Thales, takes the floor at the Kiseki Gala.",
+    image: "images/gala-red-carpet.jpg",
+    caption: "Guests and photographers line the red carpet at the Kiseki Gala.",
     lead: true
   },
 
