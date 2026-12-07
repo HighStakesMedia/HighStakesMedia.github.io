@@ -55,7 +55,7 @@ window.ARTICLES = [
     date: "2019-06-11",
     section: "Life & Arts",
     also: ["Zenchou"],
-    summary: "Kiseki traded its postponed tournament for a night of glitz and glam: stunning entrances, a rabbit behind the bar, a Devil on the dance floor... and, before it was over, a brawl at that very same bar.",
+    summary: "Kiseki traded its postponed tournament for a night of glitz and glam: stunning entrances, a Devil on the dance floor... and, before it was over, a brawl at that very same bar.",
     author: "Kivriel"
   },
 
