@@ -50,6 +50,18 @@
 window.ARTICLES = [
 
   {
+    title: "Zenchou’s Elite Series, Part One: A Sit-Down with Roxana of Shindou Investigative",
+    url: "zenchous-elite-series-roxana.html",
+    date: "2019-07-11",
+    section: "Zenchou",
+    also: ["Politics"],
+    summary: "In the first of a new interview series with the city's most prolific organizations, Shindou Investigative's Roxana Rodriguez answers High Stakes Media's questions... and leaves a few unanswered.",
+    author: "Cenon",
+    image: "images/elite-roxana-interview.jpg",
+    caption: "Roxana of Shindou Investigative sits down with High Stakes Media’s Cenon."
+  },
+
+  {
     title: "The Kiseki Gala; Glitz, Glam and a Bar Brawl",
     url: "kiseki-gala-report.html",
     date: "2019-06-11",
