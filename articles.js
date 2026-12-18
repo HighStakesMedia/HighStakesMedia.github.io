@@ -52,7 +52,7 @@ window.ARTICLES = [
   {
     title: "Zenchou’s Elite Series, Part One: A Sit-Down with Roxana of Shindou Investigative",
     url: "zenchous-elite-series-roxana.html",
-    date: "2019-08-01",
+    date: "2019-07-11",
     section: "Zenchou",
     also: ["Politics"],
     summary: "In the first of a new interview series with the city's most prolific organizations, Shindou Investigative's Roxana Rodriguez answers High Stakes Media's questions... and leaves a few unanswered.",
