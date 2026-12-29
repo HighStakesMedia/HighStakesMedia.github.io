@@ -50,6 +50,18 @@
 window.ARTICLES = [
 
   {
+    title: "An Interview with Everett Edelweiss",
+    url: "kiseki-headmaster-interview-everett-edelweiss.html",
+    date: "2019-09-18",
+    section: "Zenchou",
+    also: ["Politics"],
+    summary: "With the race for Kiseki Academy's next Headmaster underway, Everett Edelweiss talks neutrality, hard decisions and the burden of leading.",
+    author: "Crowe Vane",
+    image: "images/kiseki-academy.jpg",
+    caption: "Kiseki Academy, where the race for the next Headmaster is drawing attention."
+  },
+
+  {
     title: "Zenchou’s Elite Series, Part One: A Sit-Down with Roxana of Shindou Investigative",
     url: "zenchous-elite-series-roxana.html",
     date: "2019-07-11",
