@@ -64,7 +64,7 @@ window.ARTICLES = [
   {
     title: "An Interview with Everett Edelweiss",
     url: "kiseki-headmaster-interview-everett-edelweiss.html",
-    date: "2019-09-18",
+    date: "2019-08-16",
     section: "Zenchou",
     also: ["Politics"],
     summary: "With the race for Kiseki Academy's next Headmaster underway, Everett Edelweiss talks neutrality, hard decisions and the burden of leading.",
