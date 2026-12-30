@@ -50,6 +50,18 @@
 window.ARTICLES = [
 
   {
+    title: "Zenchou’s Elite Series, Part Two: A Sit-Down with Mao of the Executive",
+    url: "zenchous-elite-series-mao.html",
+    date: "2019-08-18",
+    section: "Zenchou",
+    also: ["Politics"],
+    summary: "The interview series continues with Mao, who speaks for the Executive on the Koyomi investigations, the Ito and protecting the city's mundane citizens.",
+    author: "Cenon",
+    image: "images/elite-mao.jpg",
+    caption: "Mao, representative of the Executive."
+  },
+
+  {
     title: "An Interview with Everett Edelweiss",
     url: "kiseki-headmaster-interview-everett-edelweiss.html",
     date: "2019-09-18",
