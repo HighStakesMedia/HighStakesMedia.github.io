@@ -50,6 +50,18 @@
 window.ARTICLES = [
 
   {
+    title: "One Cannot Serve Two Masters: An Interview with Gou Chen",
+    url: "kiseki-headmaster-interview-gou-chen.html",
+    date: "2019-08-18",
+    section: "Zenchou",
+    also: ["Politics"],
+    summary: "The Headmaster candidate says he would quit his city post to lead Kiseki.",
+    author: "Crowe Vane",
+    image: "images/headmaster-gou-chen.jpg",
+    caption: "Gou Chen, photographed for High Stakes Media."
+  },
+
+  {
     title: "Zenchou’s Elite Series, Part Two: A Sit-Down with Mao of the Executive",
     url: "zenchous-elite-series-mao.html",
     date: "2019-08-18",
